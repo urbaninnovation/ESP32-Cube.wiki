@@ -13,7 +13,7 @@ Würfelseite 4
 
 -	Frei
 Würfelseite 4: 
--	Batterie mit Automatischer Klappe, 
+-	Batterie mit automatischer Klappe, Servo 
 -	Schiebeschalter ON/OFF; 
 -	Vier 7-Segment Anzeige, 
 -	2 mal Touchschalter, 
