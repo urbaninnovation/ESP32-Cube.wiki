@@ -1,0 +1,24 @@
+Welcome to the ESP32-Cube wiki!
+
+Cube 6 * 6 * 6 CM
+216 cm³ Volumen
+
+Hardware:
+Würfelseite 1 (Unterseite):
+-	Drehencoder als Fuß, 
+-	Gyroskop (Lageerkennung/ Kompass) 
+Würfelseite 2:
+-	Frei 
+Würfelseite 4 
+
+-	Frei
+Würfelseite 4: 
+-	Batterie mit Automatischer Klappe, 
+-	Schiebeschalter ON/OFF; 
+-	Vier 7-Segment Anzeige, 
+-	2 mal Touchschalter, 
+Würfelseite 5:
+-	Auslass USB Buchse  
+Würfelseite 6 (Oberseite): 
+-	Lüftungsschlitz / esp32 Mount
+
