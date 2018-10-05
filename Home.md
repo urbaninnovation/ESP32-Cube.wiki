@@ -3,7 +3,7 @@ Welcome to the ESP32-Cube wiki!
 Cube 6 * 6 * 6 CM
 216 cm³ Volumen
 
-Hardware:
+# Hardware:
 Würfelseite 1 (Unterseite):
 -	Drehencoder als Fuß, 
 -	Gyroskop (Lageerkennung/ Kompass) 
