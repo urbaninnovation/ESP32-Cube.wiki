@@ -17,6 +17,7 @@ Würfelseite 4:
 -	Schiebeschalter ON/OFF; 
 -	Vier 7-Segment Anzeige, 
 -	2 mal Touchschalter, 
+-       Photodiode um Helligkeit zu messen. Messung steuert Helligkeit von der 7-Segment Anzeige
 Würfelseite 5:
 -	Auslass USB Buchse  
 Würfelseite 6 (Oberseite): 
