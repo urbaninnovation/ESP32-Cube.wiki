@@ -11,8 +11,7 @@ Würfelseite 1 (Unterseite):
 -	Gyroskop (Lageerkennung/ Kompass) 
 Würfelseite 2:
 -	Frei 
-Würfelseite 4 
-
+Würfelseite 3:
 -	Frei
 Würfelseite 4: 
 -	Batterie mit automatischer Klappe, Servo 
@@ -21,7 +20,7 @@ Würfelseite 4:
 -	2 mal Touchschalter, 
 -       Photodiode um Helligkeit zu messen. Messung steuert Helligkeit von der 7-Segment Anzeige
 Würfelseite 5:
--	Auslass USB Buchse  
+-       Frei  
 Würfelseite 6 (Oberseite): 
 -	Lüftungsschlitz / esp32 Mount
-
+-	Auslass USB Buchse 
