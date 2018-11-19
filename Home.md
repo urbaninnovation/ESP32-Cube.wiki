@@ -5,7 +5,7 @@ https://github.com/urbaninnovation/ESP32-Cube/wiki/Allgemeine-Beschreibung
 Cube 6 * 6 * 6 CM
 216 cm³ Volumen
 
-# Hardware:
+#Hardware
 Würfelseite 1 (Unterseite):
 -	Drehencoder als Fuß, 
 -	Gyroskop (Lageerkennung/ Kompass) 
@@ -24,3 +24,4 @@ Würfelseite 5:
 Würfelseite 6 (Oberseite): 
 -	Lüftungsschlitz / esp32 Mount
 -	Auslass USB Buchse 
+
