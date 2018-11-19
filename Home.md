@@ -1,5 +1,7 @@
 Welcome to the ESP32-Cube wiki!
 
+https://github.com/urbaninnovation/ESP32-Cube/wiki/Allgemeine-Beschreibung
+
 Cube 6 * 6 * 6 CM
 216 cm³ Volumen
 
